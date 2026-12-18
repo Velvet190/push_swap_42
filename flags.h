@@ -3,20 +3,22 @@
 /*                                                        :::      ::::::::   */
 /*   flags.h                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 14:35:00 by rpaganon          #+#    #+#             */
-/*   Updated: 2026/12/11 15:35:22 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 15:22:55 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef FLAGS_H
 # define FLAGS_H
 
+#include "push_swap.h"
+
 typedef struct s_algo
 {
 	char	*flag;
-	int     (*execute)(char *arg);
+	int     (*execute)(t_node **stack_a);
 }	t_algo;
 
 int	check_flags(char *flag, t_algo *algos);

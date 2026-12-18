@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:23:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/11 18:24:43 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/17 15:31:04 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -37,6 +37,11 @@ void				rrr(t_node **stack_a, t_node **stack_b);
 void				pb(t_node **stack_a, t_node **stack_b);
 void				pa(t_node **stack_a, t_node **stack_b);
 t_node				*new_node(int value);
-void	ft_lstadd_back(t_node **lst, int value);
+void				ft_lstadd_back(t_node **lst, int value);
+t_node				*av_to_nodes(char **str);
+int					simple(t_node **stack_a);
+
+
+void				print_result(t_node *stack);
 
 #endif

@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:47:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/11 16:36:20 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/17 15:31:47 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,6 +46,35 @@ void	ft_lstadd_back(t_node **lst, int value)
 	tmp->next = new;
 }
 
+t_node *av_to_nodes(char **str)
+{
+	int		i;
+	t_node	*stack;
+
+	i = 0;
+	stack = new_node(ft_atoi(str[i]));
+	if (!stack)
+		return (NULL);
+	i++;
+	while(str[i])
+	{
+		ft_lstadd_back(&stack, ft_atoi(str[i]));
+		i++;
+	}
+	return (stack);
+}
+
+void	print_result(t_node *stack)
+{
+	#include <stdio.h>
+	t_node *temp;
+    temp = stack;
+    while (temp)
+    {
+        printf("%d\n", temp->value);
+        temp = temp->next;
+    }
+}
 
 
 
