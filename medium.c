@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:41 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 17:21:10 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:28:24 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -115,9 +115,9 @@ static void	push_chunks(t_node **stack_a, t_node **stack_b, int chunk)
 
 int	medium(t_node **stack_a)
 {
-	t_node *stack_b;
-	size_t n;
-	size_t chunk;
+	t_node	*stack_b;
+	size_t	n;
+	size_t	chunk;
 
 	stack_b = NULL;
 	n = ft_lstsize(*stack_a);

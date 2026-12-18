@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   flags.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 14:28:14 by rpaganon          #+#    #+#             */
-/*   Updated: 2026/12/11 15:37:32 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/18 17:24:56 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,7 @@ static int	ft_strcmp(const char *s1, const char *s2)
 
 int	check_flags(char *flag, t_algo *algos)
 {
-	int i;
+	int	i;
 
 	i = 0;
 	while (algos[i].flag)

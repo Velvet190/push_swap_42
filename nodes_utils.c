@@ -6,11 +6,12 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:47:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 17:21:17 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:23:29 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include <stdio.h>
 #include <stdlib.h>
 
 t_node	*new_node(int value)
@@ -83,7 +84,6 @@ void	print_result(t_node *stack)
 {
 	t_node	*temp;
 
-#include <stdio.h>
 	temp = stack;
 	while (temp)
 	{

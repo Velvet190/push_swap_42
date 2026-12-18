@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 14:24:40 by rpaganon          #+#    #+#             */
-/*   Updated: 2026/12/18 17:21:36 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:28:07 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,14 +17,17 @@
 
 int	main(int ac, char **av)
 {
+	t_algo	algos[5];
+	t_node	*stack_a;
+
+	algos[0] = (t_algo){"--simple", simple};
+	algos[1] = (t_algo){"--medium", medium};
+	algos[2] = (t_algo){"--complex", NULL};
+	algos[3] = (t_algo){"--adaptive", NULL};
+	algos[4] = (t_algo){NULL, NULL};
 	if (ac < 3)
 		return (1);
-	t_algo algos[] = {{"--simple", simple}, {"--medium", medium}, {"--complex",
-		NULL}, {"--adaptive", NULL}, {NULL, NULL}};
-	t_node *stack_a;
-
 	stack_a = av_to_nodes(&av[2]);
-
 	if (check_flags(av[1], algos) != -1)
 	{
 		algos[check_flags(av[1], algos)].execute(&stack_a);

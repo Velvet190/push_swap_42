@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/17 14:17:23 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 17:21:46 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:24:25 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,8 +33,8 @@ static t_node	*get_min(t_node *stack)
 
 int	simple(t_node **stack_a)
 {
-	t_node *stack_b;
-	t_node *min;
+	t_node	*stack_b;
+	t_node	*min;
 
 	stack_b = NULL;
 	while (*stack_a)
