@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 15:23:55 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 15:26:00 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:21:07 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,8 +19,6 @@ int	ft_putnstr(const char *s, int n)
 		return (-1);
 	return (n);
 }
-
-
 
 static char	*ft_itoaa_base(int value, char *str, int base)
 {
@@ -49,10 +47,10 @@ static char	*ft_itoaa_base(int value, char *str, int base)
 
 int	ft_itoa_base(int n, int base)
 {
-	int	len;
-	long	val;
-	char	*res;
-	int		i;
+	int len;
+	long val;
+	char *res;
+	int i;
 
 	val = n;
 	len = 0;

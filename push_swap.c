@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 14:24:40 by rpaganon          #+#    #+#             */
-/*   Updated: 2026/12/18 16:51:29 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:21:36 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,7 +24,6 @@ int	main(int ac, char **av)
 	t_node *stack_a;
 
 	stack_a = av_to_nodes(&av[2]);
-	
 
 	if (check_flags(av[1], algos) != -1)
 	{

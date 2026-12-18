@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:41 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 17:16:25 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:21:10 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -50,8 +50,8 @@ static int	chunk_size(size_t size)
 
 static int	get_max_pos(t_node *stack)
 {
-	int	pos;
-	int	max_pos;
+	int		pos;
+	int		max_pos;
 	size_t	max;
 
 	pos = 0;
@@ -115,9 +115,9 @@ static void	push_chunks(t_node **stack_a, t_node **stack_b, int chunk)
 
 int	medium(t_node **stack_a)
 {
-	t_node	*stack_b;
-	size_t		n;
-	size_t		chunk;
+	t_node *stack_b;
+	size_t n;
+	size_t chunk;
 
 	stack_b = NULL;
 	n = ft_lstsize(*stack_a);
