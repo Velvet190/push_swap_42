@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:47:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/17 15:31:47 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 14:54:09 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -46,7 +46,7 @@ void	ft_lstadd_back(t_node **lst, int value)
 	tmp->next = new;
 }
 
-t_node *av_to_nodes(char **str)
+t_node	*av_to_nodes(char **str)
 {
 	int		i;
 	t_node	*stack;
@@ -56,7 +56,7 @@ t_node *av_to_nodes(char **str)
 	if (!stack)
 		return (NULL);
 	i++;
-	while(str[i])
+	while (str[i])
 	{
 		ft_lstadd_back(&stack, ft_atoi(str[i]));
 		i++;
@@ -64,23 +64,33 @@ t_node *av_to_nodes(char **str)
 	return (stack);
 }
 
-void	print_result(t_node *stack)
+int	ft_lstsize(t_node *lst)
 {
-	#include <stdio.h>
-	t_node *temp;
-    temp = stack;
-    while (temp)
-    {
-        printf("%d\n", temp->value);
-        temp = temp->next;
-    }
+	t_node	*cnt;
+	int		i;
+
+	i = 0;
+	cnt = lst;
+	while (cnt != NULL)
+	{
+		cnt = cnt->next;
+		i++;
+	}
+	return (i);
 }
 
+void	print_result(t_node *stack)
+{
+	t_node	*temp;
 
-
-
-
-
+#include <stdio.h>
+	temp = stack;
+	while (temp)
+	{
+		printf("%d\n", temp->value);
+		temp = temp->next;
+	}
+}
 
 // #include "push_swap.h"
 // #include <stdio.h>
