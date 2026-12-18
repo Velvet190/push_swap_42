@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:41 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 16:56:37 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:16:25 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -122,7 +122,7 @@ int	medium(t_node **stack_a)
 	stack_b = NULL;
 	n = ft_lstsize(*stack_a);
 	assign_index(*stack_a);
-	chunk = chunk_size(stack_a);
+	chunk = chunk_size(n);
 	push_chunks(stack_a, &stack_b, chunk);
 	push_back(stack_a, &stack_b);
 	return (0);
