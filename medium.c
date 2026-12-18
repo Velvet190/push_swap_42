@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:41 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 15:11:30 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 15:20:19 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,37 +51,40 @@ static t_node	*get_max(t_node *stack)
 
 int	medium(t_node **stack_a)
 {
-	t_node *stack_b;
-	t_node *size;
-	t_node *min;
-	t_node *max;
+	t_node	*stack_b;
+	t_node	*size;
+	int	min;
+	int	max;
+	int		chunk;
 
-	int chunk;
-	chunk = ft_sqrt(ft_lstsize(stack_a));
-	size = ft_lstsize(stack_a);
-    min = get_min(stack_a);
-    max = get_max(stack_a);
-    while (stack_a)
+	chunk = ft_sqrt(ft_lstsize(*stack_a));
+	min = get_min(stack_a);
+	max = get_max(stack_a);
+    stack_b = NULL;
+	while (stack_a)
+	{
+		size = ft_lstsize(stack_a);
+		while (size != 0 && chunk != 0)
+		{
+			if ((*stack_a)->value < max && (*stack_a)->value > min)
+			{
+				pb(stack_a, &stack_b);
+				size--;
+			}
+			else
+			{
+				ra(stack_a);
+				size--;
+			}
+		}
+		chunk--;
+        max += max - min;
+        min += max - min;
+	}
+    while (stack_b)
     {
-        while (size != 0)
-        {
-            size = ft_lstsize(stack_a);
-            if ((*stack_a)->value < max && (*stack_a)->value > min)
-            {
-                pb(stack_a, &stack_b);
-                size--;
-            }
-            else
-            {
-                ra(stack_a);
-                size--;
-            }
-            
-        }
         
     }
     
-
 	stack_b = NULL;
-	
 }
