@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:47:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 14:54:09 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 16:05:26 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -64,10 +64,10 @@ t_node	*av_to_nodes(char **str)
 	return (stack);
 }
 
-int	ft_lstsize(t_node *lst)
+size_t	ft_lstsize(t_node *lst)
 {
 	t_node	*cnt;
-	int		i;
+	size_t		i;
 
 	i = 0;
 	cnt = lst;

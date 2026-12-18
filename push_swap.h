@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:23:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 15:35:08 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 16:52:31 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -44,7 +44,8 @@ t_node				*new_node(int value);
 void				ft_lstadd_back(t_node **lst, int value);
 t_node				*av_to_nodes(char **str);
 int					simple(t_node **stack_a);
-unsigned int		ft_lstsize(t_node *lst);
+int					medium(t_node **stack_a);
+size_t				ft_lstsize(t_node *lst);
 int					ft_sqrt(int nb);
 
 void				print_result(t_node *stack);
