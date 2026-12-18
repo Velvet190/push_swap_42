@@ -3,37 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   medium.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:41 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 17:28:24 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:31:43 by rpaganon         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 #include <stdio.h>
-
-static void	assign_index(t_node *stack)
-{
-	t_node	*a;
-	t_node	*b;
-	size_t	rank;
-
-	a = stack;
-	while (a)
-	{
-		rank = 0;
-		b = stack;
-		while (b)
-		{
-			if (b->value < a->value)
-				rank++;
-			b = b->next;
-		}
-		a->index = rank;
-		a = a->next;
-	}
-}
 
 static int	chunk_size(size_t size)
 {

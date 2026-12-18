@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:23:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 16:52:31 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:31:57 by rpaganon         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@ typedef struct s_node
 	int				value;
 	size_t			index;
 	char			*index_binary;
+	size_t			binary_size;
 	struct s_node	*next;
 }					t_node;
 
@@ -40,14 +41,17 @@ void				rr(t_node **stack_a, t_node **stack_b);
 void				rrr(t_node **stack_a, t_node **stack_b);
 void				pb(t_node **stack_a, t_node **stack_b);
 void				pa(t_node **stack_a, t_node **stack_b);
+void				assign_index(t_node *stack);
 t_node				*new_node(int value);
 void				ft_lstadd_back(t_node **lst, int value);
 t_node				*av_to_nodes(char **str);
 int					simple(t_node **stack_a);
-int					medium(t_node **stack_a);
+int					complex(t_node **stack_a);
 size_t				ft_lstsize(t_node *lst);
 int					ft_sqrt(int nb);
-
+char				*ft_itoa_base(int n, int base);
+size_t				ft_strlen(const char *s);
+int					medium(t_node **stack_a);
 void				print_result(t_node *stack);
 
 #endif

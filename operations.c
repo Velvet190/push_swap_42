@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 12:55:40 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 17:21:32 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/11 16:36:07 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -88,6 +88,7 @@ void	push(t_node **stack_start, t_node **stack_goal)
 	*stack_goal = first;
 	return ;
 }
+
 
 // #include "push_swap.h"
 // #include <stdio.h>

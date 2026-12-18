@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 14:24:40 by rpaganon          #+#    #+#             */
-/*   Updated: 2026/12/18 17:28:07 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 17:31:12 by rpaganon         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -22,7 +22,7 @@ int	main(int ac, char **av)
 
 	algos[0] = (t_algo){"--simple", simple};
 	algos[1] = (t_algo){"--medium", medium};
-	algos[2] = (t_algo){"--complex", NULL};
+	algos[2] = (t_algo){"--complex", complex};
 	algos[3] = (t_algo){"--adaptive", NULL};
 	algos[4] = (t_algo){NULL, NULL};
 	if (ac < 3)
