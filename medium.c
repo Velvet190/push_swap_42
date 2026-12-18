@@ -6,7 +6,7 @@
 /*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:41 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 16:50:41 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/18 16:56:37 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -35,14 +35,17 @@ static void	assign_index(t_node *stack)
 	}
 }
 
-static int	chunk_size(t_node **stack_a)
+static int	chunk_size(size_t size)
 {
-	size_t size;
-	size = ft_lstsize(*stack_a);
-    if (size <= 100)
-        return (size / 5);
-    else
-        return (size / 11);
+	int	chunk;
+
+	if (size <= 100)
+		chunk = size / 5;
+	else
+		chunk = size / 11;
+	if (chunk < 1)
+		chunk = 1;
+	return (chunk);
 }
 
 static int	get_max_pos(t_node *stack)
