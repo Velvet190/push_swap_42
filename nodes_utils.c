@@ -6,7 +6,7 @@
 /*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:47:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/21 18:07:31 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 18:18:30 by rpaganon         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,10 +53,7 @@ t_node	*av_to_nodes(char **str)
 	t_node	*stack;
 
 	i = 0;
-	stack = new_node(ft_atoi(str[i]));
-	if (!stack)
-		return (NULL);
-	i++;
+	stack = NULL;
 	while (str[i])
 	{
 		if (is_number(str[i]))
