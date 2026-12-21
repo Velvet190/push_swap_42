@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   nodes_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:47:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 16:24:32 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 16:56:02 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -68,7 +68,7 @@ t_node	*av_to_nodes(char **str)
 size_t	ft_lstsize(t_node *lst)
 {
 	t_node	*cnt;
-	size_t		i;
+	size_t	i;
 
 	i = 0;
 	cnt = lst;

@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   complex.c                                          :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 16:38:50 by rpaganon          #+#    #+#             */
-/*   Updated: 2026/12/18 17:51:28 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 16:43:18 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -79,5 +79,6 @@ int	complex(t_node **stack_a)
 		clear_stackb(stack_a, &stack_b);
 		i++;
 	}
+	print_result(*stack_a);
 	return (0);
 }
