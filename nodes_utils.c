@@ -3,14 +3,15 @@
 /*                                                        :::      ::::::::   */
 /*   nodes_utils.c                                      :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
+/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:47:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/21 16:56:02 by vlaval-a         ###   ########.fr       */
+/*   Updated: 2026/12/21 18:07:31 by rpaganon         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
+#include "flags.h"
 #include <stdlib.h>
 
 t_node	*new_node(int value)
@@ -58,7 +59,8 @@ t_node	*av_to_nodes(char **str)
 	i++;
 	while (str[i])
 	{
-		ft_lstadd_back(&stack, ft_atoi(str[i]));
+		if (is_number(str[i]))
+			ft_lstadd_back(&stack, ft_atoi(str[i]));
 		i++;
 	}
 	assign_index(stack);

@@ -6,7 +6,7 @@
 /*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/11 14:24:40 by rpaganon          #+#    #+#             */
-/*   Updated: 2026/12/18 17:57:14 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 18:04:32 by rpaganon         ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,9 +27,9 @@ int	main(int ac, char **av)
 	algos[4] = (t_algo){NULL, NULL};
 	if (ac < 3)
 		return (1);
-	stack_a = av_to_nodes(&av[2]);
-	if (check_flags(av[1], algos) != -1)
-		algos[check_flags(av[1], algos)].execute(&stack_a);
+	stack_a = av_to_nodes(&av[1]);
+	if (check_flags(av, ac, algos) != -1)
+		algos[check_flags(av, ac, algos)].execute(&stack_a);
 	else
 		write(2, "Flag Error\n", 11);
 	return (0);
