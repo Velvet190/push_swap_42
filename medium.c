@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   medium.c                                           :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: rpaganon <rpaganon@student.42lyon.fr>      +#+  +:+       +#+        */
+/*   By: vlaval-a <vlaval-a@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/18 14:36:41 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/18 17:31:43 by rpaganon         ###   ########lyon.fr   */
+/*   Updated: 2026/12/21 14:57:10 by vlaval-a         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,12 +15,13 @@
 
 static int	chunk_size(size_t size)
 {
+	int	nb_chunks;
 	int	chunk;
 
-	if (size <= 100)
-		chunk = size / 5;
-	else
-		chunk = size / 11;
+	nb_chunks = ft_sqrt(size) / 2;
+	if (nb_chunks < 1)
+		nb_chunks = 1;
+	chunk = size / nb_chunks;
 	if (chunk < 1)
 		chunk = 1;
 	return (chunk);
