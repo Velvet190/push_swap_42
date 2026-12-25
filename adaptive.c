@@ -1,18 +1,18 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   adaptative.c                                       :+:      :+:    :+:   */
+/*   adaptive.c                                         :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: raphael <raphael@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/25 21:29:17 by raphael           #+#    #+#             */
-/*   Updated: 2026/12/25 21:32:23 by raphael          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 21:55:18 by raphael          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "push_swap.h"
 
-static  int	compute_disorder(t_node *a)
+static  double	compute_disorder(t_node *a)
 {
 	t_node	*b;
 	size_t	bad;

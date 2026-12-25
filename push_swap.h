@@ -6,7 +6,7 @@
 /*   By: raphael <raphael@student.42lyon.fr>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/10 15:23:26 by vlaval-a          #+#    #+#             */
-/*   Updated: 2026/12/25 21:46:40 by raphael          ###   ########lyon.fr   */
+/*   Updated: 2026/12/25 21:49:46 by raphael          ###   ########lyon.fr   */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -53,5 +53,6 @@ char				*ft_itoa_base(int n, int base);
 size_t				ft_strlen(const char *s);
 int					medium(t_node **stack_a);
 void				print_result(t_node *stack);
+int					choose_algo(t_node *a);
 
 #endif
